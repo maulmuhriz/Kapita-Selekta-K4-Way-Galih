@@ -46,7 +46,7 @@
 | 6 | Slide presentasi akhir (PDF) | `06_Slide_Presentasi/K4_WayGalih_Slide_Akhir.pdf` | Ada |
 | 7 | Logbook kelompok (PDF) | `07_Logbook/K4_WayGalih_Logbook_Kelompok.pdf` | Ada |
 | 7 | Logbook individu (video YouTube 3–5 menit) | tabel Anggota Kelompok di README ini | 6/6 terisi |
-| 7 | Tautan video logbook (dokumen) | `07_Logbook/K4_WayGalih_Tautan_Video_Logbook.docx` | 6/6 terisi |
+| 7 | Tautan video logbook (dokumen) | `07_Logbook/K4_WayGalih_Tautan_Video_Logbook.pdf` | 6/6 terisi |
 | 8 | Tautan seluruh luaran (Github & public) | README ini | Sebagian — lihat tabel di atas |
 
 ## Struktur Folder
