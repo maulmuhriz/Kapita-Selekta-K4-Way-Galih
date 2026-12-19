@@ -32,7 +32,7 @@
 
 | # | Berkas | Lokasi di repo | Status |
 |---|---|---|---|
-| 1 | Laporan akhir (Template Laporan Akhir Proyek SDGs Desa) | `01_Laporan_Akhir/K4_WayGalih_Laporan_Akhir.docx` | Ada |
+| 1 | Laporan akhir (Template Laporan Akhir Proyek SDGs Desa) | `01_Laporan_Akhir/K4_WayGalih_Laporan_Akhir.pdf` | Ada |
 | 2 | Artikel ilmiah | `02_Artikel_Ilmiah/K4_WayGalih_Artikel_Ilmiah.docx` | Ada |
 | 2 | Artikel media massa | `02_Artikel_Ilmiah/K4_WayGalih_Artikel_Media_Massa.docx` | Ada |
 | 2 | Bukti submit | `02_Artikel_Ilmiah/K4_WayGalih_Bukti_Submit.png` | Ada |
@@ -43,10 +43,10 @@
 | 5 | Surat pernyataan publikasi | `05_Perizinan_dan_Etika/K4_WayGalih_Surat_Pernyataan_Publikasi.pdf` | Ada |
 | 5 | Pernyataan orisinalitas | `05_Perizinan_dan_Etika/` | **Belum ada** |
 | 5 | Pengungkapan penggunaan AI | `05_Perizinan_dan_Etika/` | **Belum ada** |
-| 6 | Slide presentasi akhir (PPTX + PDF) | `06_Slide_Presentasi/` | Ada |
-| 7 | Logbook kelompok | `07_Logbook/K4_WayGalih_Logbook_Kelompok.docx` (+ PDF) | Ada |
-| 7 | Logbook individu (video YouTube 3–5 menit) | tabel Anggota Kelompok di README ini | 5/6 terisi (124140008 kosong) |
-| 7 | Tautan video logbook (dokumen) | `07_Logbook/K4_WayGalih_Tautan_Video_Logbook.docx` | 5/6 terisi (124140008 kosong) |
+| 6 | Slide presentasi akhir (PDF) | `06_Slide_Presentasi/K4_WayGalih_Slide_Akhir.pdf` | Ada |
+| 7 | Logbook kelompok (PDF) | `07_Logbook/K4_WayGalih_Logbook_Kelompok.pdf` | Ada |
+| 7 | Logbook individu (video YouTube 3–5 menit) | tabel Anggota Kelompok di README ini | 6/6 terisi |
+| 7 | Tautan video logbook (dokumen) | `07_Logbook/K4_WayGalih_Tautan_Video_Logbook.docx` | 6/6 terisi |
 | 8 | Tautan seluruh luaran (Github & public) | README ini | Sebagian — lihat tabel di atas |
 
 ## Struktur Folder
@@ -54,11 +54,11 @@
 ```
 01_Laporan_Akhir/                 Laporan akhir
 02_Artikel_Ilmiah/                Artikel ilmiah, artikel media massa, bukti submit
-03_Produk_dan_User_Guide/         User Guide (PDF/DOCX), PRD, Proposal
+03_Produk_dan_User_Guide/         User Guide (PDF), PRD, Proposal
 04_BAST/                          Berita Acara Serah Terima (scan bertanda tangan)
 05_Perizinan_dan_Etika/           Surat pernyataan publikasi (+ izin/etika lain: TODO)
-06_Slide_Presentasi/              Slide akhir (PPTX + PDF)
-07_Logbook/                       Logbook kelompok + dokumen tautan video logbook individu
+06_Slide_Presentasi/              Slide akhir (PDF)
+07_Logbook/                       Logbook kelompok (PDF), tautan video logbook, skrip video
 08_Dokumentasi/                   Foto kondisi awal & kegiatan lapangan (JPG)
 09_Lampiran/                      Data pre/post-test, testing, template
 ```
@@ -69,4 +69,5 @@
 - **Penamaan berkas** mengikuti format `K[nomor]_[Desa]_[Nama Berkas]` → `K4_WayGalih_...`.
 - **BAST & keberlanjutan:** Tabel 5.1 Laporan Akhir masih memuat placeholder `[Perkiraan biaya & sumber dana desa perlu disepakati]` dan `[Tanggal Berita Acara Serah Terima belum diisi]`. Pastikan BAST memuat rencana hosting dan penanggung jawab dari pihak mitra.
 - **Data & foto warga:** gunakan hanya dengan izin tertulis; lihat checklist dokumen izin/etika di atas.
+- **Berkas .docx/.pptx yang belum punya PDF** (artikel, PRD, proposal, tautan video, test plan, template) masih menunggu konversi PDF oleh ketua kelompok.
 - Berkas rusak atau tautan tidak dapat dibuka dianggap belum dikumpulkan.
