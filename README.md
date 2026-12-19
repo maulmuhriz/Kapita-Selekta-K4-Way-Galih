@@ -47,8 +47,8 @@
 | 5 | Pengungkapan penggunaan AI | `05_Perizinan_dan_Etika/` | **Belum ada** |
 | 6 | Slide presentasi akhir (PPTX + PDF) | `06_Slide_Presentasi/` | Ada |
 | 7 | Logbook kelompok | `07_Logbook/K4_WayGalih_Logbook_Kelompok.docx` (+ PDF) | Ada |
-| 7 | Logbook individu (6 mahasiswa) | `07_Logbook/K4_WayGalih_Logbook_<NIM>.docx` | Ada |
-| 7 | Tautan video logbook | `07_Logbook/K4_WayGalih_Tautan_Video_Logbook.docx` | 5/6 terisi (124140008 kosong) |
+| 7 | Logbook individu (video YouTube 3–5 menit) | tabel Anggota Kelompok di README ini | 5/6 terisi (124140008 kosong) |
+| 7 | Tautan video logbook (dokumen) | `07_Logbook/K4_WayGalih_Tautan_Video_Logbook.docx` | 5/6 terisi (124140008 kosong) |
 | 8 | Tautan seluruh luaran (Github & public) | README ini | Sebagian — lihat tabel di atas |
 
 ## Struktur Folder
@@ -60,7 +60,7 @@
 04_BAST/                          Berita Acara Serah Terima (scan bertanda tangan)
 05_Perizinan_dan_Etika/           Surat pernyataan publikasi (+ izin/etika lain: TODO)
 06_Slide_Presentasi/              Slide akhir (PPTX + PDF)
-07_Logbook/                       Logbook kelompok, logbook 6 individu, tautan video
+07_Logbook/                       Logbook kelompok + dokumen tautan video logbook individu
 08_Dokumentasi/                   Foto kondisi awal & kegiatan lapangan (JPG)
 09_Lampiran/                      Data pre/post-test, testing, template
 ```
