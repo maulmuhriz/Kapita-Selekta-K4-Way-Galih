@@ -1,6 +1,6 @@
 # UAS Kapita Selekta IF25-41031 — Kelompok 4 (RA) — Desa Way Galih
 
-**Judul:** Sistem Absensi Pegawai Kantor Desa Way Galih Berbasis Web dengan Integrasi QR Code dan Verifikasi GPS untuk Mendukung SDGs Desa 16 (indikator 16.6.2.(a))
+**Judul:** Sistem Absensi Pegawai Kantor Desa Way Galih Berbasis Web dengan Integrasi QR Code dan Verifikasi GPS untuk Mendukung SDGs Desa 16 (indikator 16.6.2.(a) dan 16.6.1.(b))
 **Mata Kuliah:** Kapita Selekta IF25-41031 · Semester Ganjil 2026/2027
 **Mitra:** Pemerintah Desa Way Galih, Kec. Tanjung Bintang, Kab. Lampung Selatan (Kepala Desa: Joko Waskito)
 **Dosen Pengampu:** Ilham Firman Ashari, S.Kom., M.T.
@@ -10,7 +10,7 @@
 
 | NIM | Nama | Peran | Video Logbook (YouTube) |
 |---|---|---|---|
-| 124140008 | Maulana Muhammad Rizki (Ketua) | Project Manager | **TODO: isi tautan** |
+| 124140008 | Maulana Muhammad Rizki (Ketua) | Project Manager | https://youtu.be/S_cpOtRaOwk |
 | 124140122 | Rizki Merdiyansah | Back End Developer | https://youtu.be/F9ONMvC1AOA |
 | 124140098 | Chesya Margaretha Deto | Front End Developer | https://youtu.be/qsWgDtwXaGo |
 | 124140056 | Jelita Ayu Resito Siregar | UI/UX Designer | https://youtu.be/-sEIFeI6Z7g |
@@ -21,7 +21,7 @@
 
 | Luaran | Tautan | Status |
 |---|---|---|
-| Repositori produk | https://github.com/maulmuhriz/absensi-desa-way-galih | **PRIVATE — wajib dijadikan public** |
+| Repositori produk | https://github.com/maulmuhriz/absensi-desa-way-galih | Public |
 | Demo / presentasi | https://maulmuhriz.github.io/presentasi-absensi-way-galih/ | Public |
 | Video demonstrasi produk | TODO: unggah `absensi-demo.mp4` ke YouTube lalu isi tautan | Belum |
 | Artikel ilmiah | TODO: isi tautan publikasi/OJS bila ada | — |
