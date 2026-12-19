@@ -40,8 +40,6 @@
 | 3 | Repositori produk | tautan di atas | **Private — ubah ke public** |
 | 3 | User Guide | `03_Produk_dan_User_Guide/K4_WayGalih_User_Guide.pdf` | Ada |
 | 4 | BAST ditandatangani mitra | `04_BAST/K4_WayGalih_BAST.pdf` | Ada — cek kelengkapan hosting & PIC |
-| 5 | Izin mitra | `05_Perizinan_dan_Etika/` | **Belum ada** |
-| 5 | Izin publikasi data/foto warga (tertulis) | `05_Perizinan_dan_Etika/` | **Belum ada** |
 | 5 | Surat pernyataan publikasi | `05_Perizinan_dan_Etika/K4_WayGalih_Surat_Pernyataan_Publikasi.pdf` | Ada |
 | 5 | Pernyataan orisinalitas | `05_Perizinan_dan_Etika/` | **Belum ada** |
 | 5 | Pengungkapan penggunaan AI | `05_Perizinan_dan_Etika/` | **Belum ada** |
