@@ -72,4 +72,3 @@
 - **BAST & keberlanjutan:** Tabel 5.1 Laporan Akhir masih memuat placeholder `[Perkiraan biaya & sumber dana desa perlu disepakati]` dan `[Tanggal Berita Acara Serah Terima belum diisi]`. Pastikan BAST memuat rencana hosting dan penanggung jawab dari pihak mitra.
 - **Data & foto warga:** gunakan hanya dengan izin tertulis; lihat checklist dokumen izin/etika di atas.
 - Berkas rusak atau tautan tidak dapat dibuka dianggap belum dikumpulkan.
-- Mencontek atau bekerja sama antarkelompok saat ujian bernilai 0.
