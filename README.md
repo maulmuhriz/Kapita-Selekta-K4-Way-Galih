@@ -23,7 +23,7 @@
 |---|---|---|
 | Repositori produk | https://github.com/maulmuhriz/absensi-desa-way-galih | Public |
 | Demo / presentasi | https://maulmuhriz.github.io/presentasi-absensi-way-galih/ | Public |
-| Video demonstrasi produk | TODO: unggah `absensi-demo.mp4` ke YouTube lalu isi tautan | Belum |
+| Video demonstrasi produk | https://youtu.be/R1xpOYyFVGY | Public |
 | Artikel ilmiah | TODO: isi tautan publikasi/OJS bila ada | — |
 | Artikel media massa | TODO: isi tautan bila ada | — |
 | LoA artikel (opsional, bonus +10) | TODO: simpan di `02_Artikel_Ilmiah/` bila terbit | — |
