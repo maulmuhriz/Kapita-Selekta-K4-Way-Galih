@@ -58,7 +58,7 @@
 04_BAST/                          Berita Acara Serah Terima (scan bertanda tangan)
 05_Perizinan_dan_Etika/           Surat pernyataan publikasi (+ izin/etika lain: TODO)
 06_Slide_Presentasi/              Slide akhir (PDF)
-07_Logbook/                       Logbook kelompok (PDF), tautan video logbook, skrip video
+07_Logbook/                       Logbook kelompok (PDF), tautan video logbook
 08_Lampiran/                      Data pre/post-test, testing
 ```
 
