@@ -60,7 +60,7 @@
 06_Slide_Presentasi/              Slide akhir (PDF)
 07_Logbook/                       Logbook kelompok (PDF), tautan video logbook, skrip video
 08_Dokumentasi/                   Foto kondisi awal & kegiatan lapangan (JPG)
-09_Lampiran/                      Data pre/post-test, testing, template
+09_Lampiran/                      Data pre/post-test, testing
 ```
 
 ## Catatan
@@ -69,5 +69,5 @@
 - **Penamaan berkas** mengikuti format `K[nomor]_[Desa]_[Nama Berkas]` → `K4_WayGalih_...`.
 - **BAST & keberlanjutan:** Tabel 5.1 Laporan Akhir masih memuat placeholder `[Perkiraan biaya & sumber dana desa perlu disepakati]` dan `[Tanggal Berita Acara Serah Terima belum diisi]`. Pastikan BAST memuat rencana hosting dan penanggung jawab dari pihak mitra.
 - **Data & foto warga:** gunakan hanya dengan izin tertulis; lihat checklist dokumen izin/etika di atas.
-- **Berkas .docx/.pptx yang belum punya PDF** (artikel, PRD, proposal, tautan video, test plan, template) masih menunggu konversi PDF oleh ketua kelompok.
+- **Berkas .docx/.pptx yang belum punya PDF** (artikel, PRD, proposal, tautan video, test plan) masih menunggu konversi PDF oleh ketua kelompok.
 - Berkas rusak atau tautan tidak dapat dibuka dianggap belum dikumpulkan.
