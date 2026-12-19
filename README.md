@@ -33,8 +33,8 @@
 | # | Berkas | Lokasi di repo | Status |
 |---|---|---|---|
 | 1 | Laporan akhir (Template Laporan Akhir Proyek SDGs Desa) | `01_Laporan_Akhir/K4_WayGalih_Laporan_Akhir.pdf` | Ada |
-| 2 | Artikel ilmiah | `02_Artikel_Ilmiah/K4_WayGalih_Artikel_Ilmiah.docx` | Ada |
-| 2 | Artikel media massa | `02_Artikel_Ilmiah/K4_WayGalih_Artikel_Media_Massa.docx` | Ada |
+| 2 | Artikel ilmiah | `02_Artikel_Ilmiah/K4_WayGalih_Artikel_Ilmiah.pdf` | Ada |
+| 2 | Artikel media massa | `02_Artikel_Ilmiah/K4_WayGalih_Artikel_Media_Massa.pdf` | Ada |
 | 2 | Bukti submit | `02_Artikel_Ilmiah/K4_WayGalih_Bukti_Submit.png` | Ada |
 | 2 | LoA | `02_Artikel_Ilmiah/` | Opsional — belum ada |
 | 3 | Repositori produk | tautan di atas | **Private — ubah ke public** |
